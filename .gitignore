@@ -1,0 +1,36 @@
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tif# macOS
+.DS_Store
+
+# Imágenes
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tif
+*.tiff
+
+# Videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Comprimidos
+*.zip
+*.tar.gz
+*.rar
+
+*.tiff
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.tar.gz
+*.rar
